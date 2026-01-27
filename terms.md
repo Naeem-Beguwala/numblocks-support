@@ -1,3 +1,8 @@
+---
+layout: page
+title: Terms of Use
+permalink: /terms/
+---
 
 By using **Number Blocks Sudoku**, you agree to these terms.
 
