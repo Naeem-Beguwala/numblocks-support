@@ -20,6 +20,6 @@ This app does not knowingly collect personal information from children.
 If this policy changes, we will update this page with the new version and date.
 
 ## Contact
-For support, please use the Support page (link provided in-app).
+For support, please use the Support page (https://naeem-beguwala.github.io/numblocks-support/support-form.html).
 
 **Last updated:** 2026-01-27
