@@ -26,7 +26,7 @@ Please include:
 ## Contact Support
 We don’t provide email support. Please use this form:
 
-**Support Form:** <PASTE_YOUR_GOOGLE_FORM_LINK_HERE>
+**Support Form:** https://naeem-beguwala.github.io/numblocks-support/support-form.html
 
 (You can submit anonymously if you prefer.)
 
