@@ -16,6 +16,6 @@ To the maximum extent permitted by law, we are not liable for damages arising fr
 We may update these terms from time to time by updating this page.
 
 ## Contact
-For support, please use the Support page (linked in-app).
+For support, please use the Support page (https://naeem-beguwala.github.io/numblocks-support/support-form.html).
 
 **Last updated:** 2026-01-27
