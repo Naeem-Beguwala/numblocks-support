@@ -1,4 +1,3 @@
-# Support
 
 Thanks for playing **Number Blocks Sudoku**.
 
