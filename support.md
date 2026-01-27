@@ -1,3 +1,8 @@
+---
+layout: page
+title: Support
+permalink: /support/
+---
 
 Thanks for playing **Number Blocks Sudoku**.
 
