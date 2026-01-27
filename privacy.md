@@ -1,3 +1,8 @@
+---
+layout: page
+title: Privacy Policy
+permalink: /privacy/
+---
 
 **Number Blocks Sudoku** does not collect, store, or share personal data.
 
