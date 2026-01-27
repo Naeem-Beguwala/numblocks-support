@@ -1,4 +1,3 @@
-# Terms of Use
 
 By using **Number Blocks Sudoku**, you agree to these terms.
 
