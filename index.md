@@ -1,3 +1,8 @@
+---
+layout: home
+title: Number Blocks Sudoku
+permalink: /
+---
 
 Official pages for the **Number Blocks Sudoku** mobile game.
 
