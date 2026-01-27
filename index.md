@@ -1,4 +1,3 @@
-# Number Blocks Sudoku
 
 Official pages for the **Number Blocks Sudoku** mobile game.
 
