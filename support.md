@@ -6,6 +6,10 @@ permalink: /support/
 
 Thanks for playing **Number Blocks Sudoku**.
 
+## Contact Support
+
+**Need help?** Submit a support request using our [Support Form](support-form.html)
+
 ## Quick Help (FAQ)
 
 ### How do stars work?
@@ -26,13 +30,5 @@ Please include:
 - The level number
 - What you expected vs what happened
 - A screenshot (if possible)
-
-## Contact Support
-We don’t provide email support. Please use this form:
-
-**Support Form:** https://naeem-beguwala.github.io/numblocks-support/support-form.html
-
-## Response Time
-We aim to review support requests regularly, but response times may vary.
 
 **Last updated:** 2026-01-27
